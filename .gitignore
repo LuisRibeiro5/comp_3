@@ -1,0 +1,20 @@
+# Maven / Java
+/target/
+/out/
+*.class
+/dependency-reduced-pom.xml
+
+# Pacotes gerados para distribuicao
+/Executavel/
+/dist_input/
+
+# IDE
+/.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
